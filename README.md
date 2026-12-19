@@ -6,6 +6,10 @@ baseline request, so every finding points at a specific weakness.
 
 ![CI](https://github.com/SaahilManjunath/api-security-fuzzer/actions/workflows/ci.yml/badge.svg)
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-7%20tests-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+![API fuzzer terminal output](assets/terminal.svg)
+
 ## What it checks
 
 | Check | Weakness it looks for |
@@ -16,6 +20,14 @@ baseline request, so every finding points at a specific weakness.
 | `method-tampering` | Undocumented PUT/PATCH/DELETE succeed on a read endpoint |
 | `type-confusion` | Wrong-typed JSON fields crash the server (5xx) instead of validating |
 | `security-headers` | Missing HSTS / X-Content-Type-Options / Cache-Control |
+
+```mermaid
+flowchart LR
+    A[Baseline request] --> B[Allow-list guard]
+    B --> C[Mutate one thing<br/>auth · ID · method · types]
+    C --> D[Compare response]
+    D --> E[Findings report<br/>Markdown / JSON]
+```
 
 ## Safety first
 

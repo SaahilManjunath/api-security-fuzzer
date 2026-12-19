@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="348" viewBox="0 0 920 348" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+  <rect width="920" height="348" rx="14" fill="#0d1117"/>
+  <rect width="920" height="44" rx="14" fill="#161b22"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+  <text x="460" y="28" fill="#8b949e" text-anchor="middle" font-size="13">api-security-fuzzer — python -m fuzzer</text>
+  <text x="28" y="92" fill="#e6edf3">$ python -m fuzzer --url http://localhost:8000/api/users/1 \</text><text x="28" y="116" fill="#e6edf3">      --allow-host localhost --header &quot;Authorization: Bearer demo-token&quot;</text><text x="28" y="140" fill="#e6edf3"></text><text x="28" y="164" fill="#58a6ff"># API Fuzz Report — http://localhost:8000/api/users/1</text><text x="28" y="188" fill="#8b949e">Requests sent: 8 · Findings: 7</text><text x="28" y="212" fill="#e6edf3"></text><text x="28" y="236" fill="#f85149">[HIGH]   Endpoint responds without authentication</text><text x="28" y="260" fill="#f85149">[HIGH]   Tampered token accepted</text><text x="28" y="284" fill="#d29922">[MEDIUM] Neighbouring object ID 2 accessible (IDOR)</text><text x="28" y="308" fill="#d29922">[MEDIUM] Undocumented method DELETE succeeded</text><text x="28" y="332" fill="#8b949e">[INFO]   HSTS / X-Content-Type-Options / Cache-Control not set</text>
+</svg>
